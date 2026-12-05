@@ -8,11 +8,11 @@ brianriordanmusic [at] gmail [dot] com
 [https://www.brianriordanmusic.com/](https://www.brianriordanmusic.com/)  
 [https://github.com/guaguanco127/](https://github.com/guaguanco127/) 
 
-This repository is a project started by Brian Riordan in 2023. Users with access to either Max/MSP or Ableton Live Suite will be able to use customized patches, abstractions, externals, or Max for Live devices. Users with access to RNBO can build their own VST or AU audio plugins for free to use with their own DAW.    
+This repository is a project started by Brian Riordan in 2023. It collects Max/MSP patches, abstractions and Max for Live devices for anyone with Max/MSP or Ableton Live Suite, which includes Max for Live. If you have RNBO, you can also export many of them as VST3 or AU plugins to use in your own DAW.    
 
 The purpose of this project is primarily educational. However, some basic patches or VSTs here are designed with "DAW agnosticism" in mind. If you have access to fundamental mixing plugins, then it doesn't matter which DAW you use.
 
-The naming system (br.xxxx.xx.1.0) is because all of these are prototypes. A more "proper" name will occur when these reach a certain level of quality regarding their stability and GUI. When that happens, the effect may move to a Gumroad account. 
+The naming system (br.xxxx.xx.1.0) reflects that all of these are prototypes. They will get more "proper" names once their stability and GUI reach a certain level of quality. When that happens, the effect may move to a Gumroad account. 
 
 Please contact me at the emails provided above if you have any questions, notice any errors, or have any requests. 
 
@@ -51,7 +51,7 @@ Please contact me at the emails provided above if you have any questions, notice
 
 These effects are modeled after the Ableton Utility audio effect. Inspect the patchers to see how they are built. The benefit of having access to these effects as a VST is that they can be used in any DAW, and you can decide on the placement and order of these effects. Additionally, these can be used as externals or abstractions in Max/MSP.  
 
-Many of these effects have a RNBO patch included that allow the user to export as either a Max/MSP external, or a VST. 
+Many of these effects include an RNBO patch that lets you export them as a Max/MSP external or a VST/AU plugin. 
 
 [br.utility.gain](https://github.com/guaguanco127/br.utility.gain)  A click-free gain in dB (-72 = silence, 0 = unchanged, up to +35), mono or stereo, with or without a Gain dial, with a State outlet on the UI versions that reports the gain by name. Version 2.3.
 
@@ -91,15 +91,15 @@ Many of these effects have a RNBO patch included that allow the user to export a
 
 ## <a name="grain"></a>Glitch/Granular Effects
 
-[br.munge](https://github.com/guaguanco127/br.munge) A real-time granulator and an emulation of the munger~ external object from Max/MSP. Additional features, such as the processing of a stereo signal, additional amplitude and stereo envelopes, ping-pong feedback, and a freeze that keeps the grains playing from only the last moments of the input (with a smooth release, safe for sensors and controllers), are included. Fast grains never read past the record head. On/Off with Thru/Aux mode. Two abstractions: br.munge.2.0, a plain object whose inlets take numbers or signals (LFOs, envelopes), and br.munge.ui.2.0 with the panel and a State outlet that reports every setting by name; example patch included. Version 2.0.
+[br.munge](https://github.com/guaguanco127/br.munge) A real-time granulator based on the munger~ external from PeRColate. It adds stereo processing, amplitude and stereo envelopes, ping-pong feedback, and a freeze that keeps the grains playing from only the last moments of the input (with a smooth release, safe for sensors and controllers). Fast grains never read past the record head. On/Off with Thru/Aux mode. Two abstractions: br.munge.2.0, a plain object whose inlets take numbers or signals (LFOs, envelopes), and br.munge.ui.2.0 with the panel and a State outlet that reports every setting by name; example patch included. Version 2.0.
 
-[br.stutter.a](https://github.com/guaguanco127/br.stutter.a) An abstraction/device that is built around the Max/MSP stutter~ object. A real-time granular glitch effect that is a signal capture buffer. The abstraction has a State outlet that reports every setting by name, and an example patch. Version 1.4.
+[br.stutter.a](https://github.com/guaguanco127/br.stutter.a) An abstraction/device that is built around the Max/MSP stutter~ object. A real-time granular glitch effect: it captures a piece of the live signal and repeats it. The abstraction has a State outlet that reports every setting by name, and an example patch. Version 1.4.
 
-[br.stutter.b](https://github.com/guaguanco127/br.stutter.b) An abstraction/device that is built around the Max/MSP stutter~ object. This contains all features as br.stutter.a but with extras. This effect adds LFOs in sync with each grain that can manipulate a filter, amplitude, and panning. The abstraction has a State outlet that reports every setting by name, and an example patch. Version 1.6.
+[br.stutter.b](https://github.com/guaguanco127/br.stutter.b) An abstraction/device that is built around the Max/MSP stutter~ object. It has all the features of br.stutter.a, plus extras. This effect adds LFOs in sync with each grain that can manipulate a filter, amplitude, and panning. The abstraction has a State outlet that reports every setting by name, and an example patch. Version 1.6.
 
-[br.stutter.c](https://github.com/guaguanco127/br.stutter.c) An abstraction/device that is built around the Max/MSP stutter~ object. This contains all features as br.stutter.b but with extras. This effect includes an auto re-triggering feature, auto-detection, adjustment of the phase (starting position) of the grains, and a refresher that restarts the grain when it reaches a certain position within the phase. The abstraction has a State outlet that reports every setting by name, and an example patch. Version 1.6.
+[br.stutter.c](https://github.com/guaguanco127/br.stutter.c) An abstraction/device that is built around the Max/MSP stutter~ object. It has all the features of br.stutter.b, plus extras. This effect includes an auto re-triggering feature, auto-detection, adjustment of the phase (starting position) of the grains, and a refresher that restarts the grain when it reaches a certain position within the phase. The abstraction has a State outlet that reports every setting by name, and an example patch. Version 1.6.
 
-[br.stutter.d](https://github.com/guaguanco127/br.stutter.d) An abstraction/device that is built around the Max/MSP stutter~ object. This contains all features as br.stutter.c, plus a one-way fade and filter sweep on every new grain: each grain can fade in from silence or fade out to silence, and sweep the filter open or closed, over a random time between Env Time 1 and Env Time 2. The abstraction has a State outlet that reports every setting by name, a Grab outlet, and an example patch. Version 1.0.
+[br.stutter.d](https://github.com/guaguanco127/br.stutter.d) An abstraction/device that is built around the Max/MSP stutter~ object. It has all the features of br.stutter.c, plus a one-way fade and filter sweep on every new grain: each grain can fade in from silence or fade out to silence, and sweep the filter open or closed, over a random time between Env Time 1 and Env Time 2. The abstraction has a State outlet that reports every setting by name, a Grab outlet, and an example patch. Version 1.0.
 
 [br.repeater](https://github.com/guaguanco127/br.repeater) Max/MSP abstraction: stereo repeater in gen~. Always recording, so you can grab the last 10 ms to 10 s of what just happened and loop it, ending where you pressed; grab again while it loops for the newest audio. Jump-to Position with a crossfade (no re-pitch), Speed -16 to 16 (backwards too), Size changes while it loops, two read heads so there is no dip at the loop point, all click-free. A Grab outlet bangs on every grab; the version with dials has a State outlet that reports every setting by name, and an example patch. Max/MSP, RNBO and Max for Live. Version 1.1.
 
@@ -112,13 +112,15 @@ Many of these effects have a RNBO patch included that allow the user to export a
 
 ## <a name="spectral"></a>Spectral Effects
 
-[br.freeze](https://github.com/guaguanco127/br.freeze) A spectral freeze Max/MSP object and Max for Live Device. It can also freeze automatically on every attack you play, a Feedback control layers each new freeze onto the one you are hearing, and Dry/Wet keeps the dry sound under the freeze. The abstraction has a State outlet that reports every setting by name, and an example patch. Version 1.7.
+[br.freeze](https://github.com/guaguanco127/br.freeze) A spectral freeze Max/MSP object and Max for Live device. It can also freeze automatically on every attack you play; a Feedback control layers each new freeze onto the one you are hearing, and Dry/Wet keeps the dry sound under the freeze. The abstraction has a State outlet that reports every setting by name, and an example patch. Version 1.7.
 
-[br.freezex](https://github.com/guaguanco127/br.freezex) A spectral freeze object/device similar to br.freeze, except this allows for crossfading into the next freeze by as much as 10 seconds. It can also freeze automatically on every attack you play, a Feedback control layers each new freeze onto the one you are hearing, and Dry/Wet keeps the dry sound under the freeze. The abstraction has a State outlet that reports every setting by name, and an example patch. Version 1.7.
+[br.freezex](https://github.com/guaguanco127/br.freezex) A spectral freeze object/device similar to br.freeze, except this allows for crossfading into the next freeze by as much as 10 seconds. It can also freeze automatically on every attack you play; a Feedback control layers each new freeze onto the one you are hearing, and Dry/Wet keeps the dry sound under the freeze. The abstraction has a State outlet that reports every setting by name, and an example patch. Version 1.7.
 
-[br.freeze.partials](https://github.com/guaguanco127/br.freeze.partials) A spectral-style freeze Max/MSP object and Max for Live Device: tracks the partials of live stereo input and holds them as a bank of 16 sine voices per side with Buchla-style folding and per-partial levels. Crossfades between freezes, can freeze on every attack, and includes sigmund~ (Mac + Windows). Speed and Depth set how fast and how far each partial drifts, every voice at its own random rate. The abstraction has a State outlet that reports every setting by name. Version 1.5 (Max for Live device: Live 12).
+[br.freeze.partials](https://github.com/guaguanco127/br.freeze.partials) A spectral-style freeze Max/MSP object and Max for Live device: tracks the partials of live stereo input and holds them as a bank of 16 sine voices per side with Buchla-style folding and per-partial levels. Crossfades between freezes, can freeze on every attack, and includes sigmund~ (Mac + Windows). Speed and Depth set how fast and how far each partial drifts, every voice at its own random rate. The abstraction has a State outlet that reports every setting by name. Version 1.5 (Max for Live device: Live 12).
 
-[br.pitchshift](https://github.com/guaguanco127/br.pitchshift) A pitchshifting device/object with slight latency and no artifacts. Preferred for harmonization. Comes as a plain object whose inlets take numbers or signals (LFOs, envelopes) and a UI version with a State outlet that reports every setting by name, plus an example patch. Version 2.0.
+[br.pitchshift](https://github.com/guaguanco127/br.pitchshift) A pitch shifter with slight latency, minimal artifacts and a built-in pre-shift filter. The better choice for harmonies. Comes as a plain object whose inlets take numbers or signals (LFOs, envelopes) and a UI version with a State outlet that reports every setting by name, plus an example patch. Version 2.0.
+
+[br.whammy](https://github.com/guaguanco127/br.whammy) A stereo pitch shifter in gen~ with no FFT wait: four crossfading read heads in a short delay line shift up to two octaves up or down and respond right away, with some artifacts. Thru/Aux mode; the abstraction has a State outlet that reports every setting by name, and an example patch. Includes an RNBO patch for building an external or plugin. Version 1.1.
 
 [br.harmonizer](https://github.com/guaguanco127/br.harmonizer) Play harmonies on a live voice or instrument: MIDI notes pick the pitches and retune~ shifts the input to each one, up to 8 voices. Autogain keeps quiet playing above retune~'s threshold and loud accents from overdriving it, while the harmonies follow your real dynamics. Mono or true Stereo (left and right harmonized separately), ADSR envelope, dry/wet. Max/MSP abstraction with an example patch, and a Max for Live device with a MIDI From menu (Live 12). Version 1.0.
 
@@ -196,9 +198,9 @@ br.looper Not your typical looper. Various granular effects will be a feature.
 
 br.modulator A variety of modulators (chorus, flanger, phaser, vibrato) with a variety of LFOs with folding and chaotic features. 
 
-br.synth.detect A synth that takes in an audio signal and turns it into a synth.
+br.synth.detect A synth that is played by an incoming audio signal.
 
-br.whammy A rebuilt low-latency pitch shifter in the spirit of the classic whammy pedals: it follows one note, and glitches on chords like the originals did. 
+br.whammy (next version) A rebuilt low-latency pitch shifter in the spirit of the classic whammy pedals: it follows one note, and glitches on chords like the originals did. 
 
 Many more...
 
