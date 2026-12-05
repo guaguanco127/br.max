@@ -126,7 +126,7 @@ Many of these effects have a RNBO patch included that allow the user to export a
 
 ## <a name="oscillators"></a>Oscillators
 
-[br.osc](https://github.com/guaguanco127/br.osc) An anti-aliasing Max/MSP oscillator with 8 morphing shapes, skew and hard sync: clean at audio rate, and just as good as an LFO, with extra-clean high notes on the saw and square. Version 1.1.
+[br.osc](https://github.com/guaguanco127/br.osc) An anti-aliasing Max/MSP oscillator with 8 morphing shapes, skew and hard sync: clean at audio rate, and just as good as an LFO, with extra-clean high notes on the saw and square. Includes an RNBO patch for building an external or plugin. Version 1.1.
 
 [br.noise](https://github.com/guaguanco127/br.noise) Max/MSP abstraction: a noise generator with seven colours on one control (red, pink, green, white, black, blue, violet, dark to bright, smooth level-matched blends in between) plus a Grey amount that shapes any colour with the equal-loudness curve. Sample-rate independent and click-free. Comes as a plain object whose controls take signals and a version with controls and a State outlet that reports every setting by name. Includes an RNBO patch for building an external or plugin. Version 1.0.
 
