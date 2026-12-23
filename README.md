@@ -120,8 +120,6 @@ Many of these effects include an RNBO patch that lets you export them as a Max/M
 
 [br.pitchshift](https://github.com/guaguanco127/br.pitchshift) A pitch shifter with slight latency, minimal artifacts and a built-in pre-shift filter. The better choice for harmonies. Comes as a plain object whose inlets take numbers or signals (LFOs, envelopes) and a UI version with a State outlet that reports every setting by name, plus an example patch. Version 2.0.
 
-[br.whammy](https://github.com/guaguanco127/br.whammy) A stereo pitch shifter in gen~ with no FFT wait: four crossfading read heads in a short delay line shift up to two octaves up or down and respond right away, with some artifacts. Thru/Aux mode; the abstraction has a State outlet that reports every setting by name, and an example patch. Includes an RNBO patch for building an external or plugin. Version 1.1.
-
 [br.harmonizer](https://github.com/guaguanco127/br.harmonizer) Play harmonies on a live voice or instrument: MIDI notes pick the pitches and retune~ shifts the input to each one, up to 8 voices. Autogain keeps quiet playing above retune~'s threshold and loud accents from overdriving it, while the harmonies follow your real dynamics. Mono or true Stereo (left and right harmonized separately), ADSR envelope, dry/wet. Max/MSP abstraction with an example patch, and a Max for Live device with a MIDI From menu (Live 12). Version 1.0.
 
 [br.freqshift](https://github.com/guaguanco127/br.freqshift) Max/MSP abstraction: stereo frequency shifter in gen~. Moves every partial by the same number of Hz, up or down on one bipolar Shift dial (times a Range of 1 to 2000 Hz, with a Hz readout), with a feedback delay that shifts each echo again for barber-pole spirals. Feedback up to 0.99 that can never run away, dry/wet, On/Off with Thru/Aux, all click-free, at any sample rate. Comes as a plain object whose controls take signals and a version with dials and a State outlet that reports every setting by name. Max/MSP, RNBO and Max for Live. Version 2.0.
@@ -200,7 +198,7 @@ br.modulator A variety of modulators (chorus, flanger, phaser, vibrato) with a v
 
 br.synth.detect A synth that is played by an incoming audio signal.
 
-br.whammy (next version) A rebuilt low-latency pitch shifter in the spirit of the classic whammy pedals: it follows one note, and glitches on chords like the originals did. 
+br.whammy A rebuilt low-latency pitch shifter in the spirit of the classic whammy pedals: it follows one note, and glitches on chords like the originals did. 
 
 Many more...
 
